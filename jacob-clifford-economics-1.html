@@ -72,47 +72,90 @@
           </article> 
           <article id="micro-1-video-4">
             <h3>Video 4</h3>
-          <p>Because we must choose between competing goods, we must weigh the opportunity cost of any good we choose. The opportunity cost is simply the cost of the next-best alternative, or "whatever you can't have because you've chosen X." The production possibilities curve (or production possibilities frontier) is a way of visualizing the application of our scarce resources across two alternative goods. To give an example, we can imagine a small artisan bakery deciding how to allocate 10 hours of oven and labor time per day between loaves of sourdough bread (max 15) and custom celebration cakes (max 5).</p>
+            <p>Because we must choose between competing goods, we must weigh the opportunity cost of any good we choose. The opportunity cost is simply the cost of the next-best alternative, or "whatever you can't have because you've chosen X." The production possibilities curve (or production possibilities frontier) is a way of visualizing the application of our scarce resources across two alternative goods. To give an example, we can imagine a small artisan bakery deciding how to allocate 10 hours of oven and labor time per day between loaves of sourdough bread (max 15) and custom celebration cakes (max 5).</p>
+<svg viewBox="0 0 500 320" width="500" height="320" style="display: block; margin: 16px auto; font-family: sans-serif;" role="img" aria-label="Production Possibilities Curve">
+  <!-- Axes -->
+  <line x1="60" y1="30" x2="60" y2="260" stroke="#000" stroke-width="2" />
+  <line x1="60" y1="260" x2="460" y2="260" stroke="#000" stroke-width="2" />
+  <!-- Y-Axis Labels (0 to 5, 42px per unit) -->
+  <g font-size="12" fill="#000" text-anchor="end">
+    <text x="50" y="54">5</text>
+    <text x="50" y="96">4</text>
+    <text x="50" y="138">3</text>
+    <text x="50" y="180">2</text>
+    <text x="50" y="222">1</text>
+    <text x="50" y="264">0</text>
+  </g>
+  <!-- X-Axis Labels (0 to 15, 25px per unit) -->
+  <g font-size="12" fill="#000" text-anchor="middle">
+    <text x="60" y="278">0</text>
+    <text x="135" y="278">3</text>
+    <text x="210" y="278">6</text>
+    <text x="285" y="278">9</text>
+    <text x="360" y="278">12</text>
+    <text x="435" y="278">15</text>
+  </g>
+  <!-- Axis Titles -->
+  <text x="255" y="305" text-anchor="middle" font-size="13">Sourdough Bread (Loaves)</text>
+  <text x="18" y="145" text-anchor="middle" font-size="13" transform="rotate(-90 18 145)">Custom Cakes (Cakes)</text>
+  <!-- Concave Curve passing directly through A(60,50), B(285,92), C(360,134), D(435,260) -->
+  <path d="M 60 50 C 160 55, 235 72, 285 92 C 325 108, 345 120, 360 134 C 395 168, 420 210, 435 260" fill="none" stroke="#000" stroke-width="2" />
+  <!-- Points ON the Curve -->
+  <circle cx="60" cy="50" r="4" fill="#000" />
+  <text x="68" y="46" font-size="12">A (0, 5)</text>
+  <circle cx="285" cy="92" r="4" fill="#000" />
+  <text x="293" y="88" font-size="12">B (9, 4)</text>
+  <circle cx="360" cy="134" r="4" fill="#000" />
+  <text x="368" y="130" font-size="12">C (12, 3)</text>
+  <circle cx="435" cy="260" r="4" fill="#000" />
+  <text x="442" y="254" font-size="12">D (15, 0)</text>
+  <!-- Point INSIDE the Curve (Inefficient) -->
+  <circle cx="210" cy="176" r="4" fill="#000" />
+  <text x="210" y="194" text-anchor="middle" font-size="12">Inefficient (6, 2)</text>
+  <!-- Point OUTSIDE the Curve (Unattainable) -->
+  <circle cx="385" cy="70" r="4" fill="#000" />
+  <text x="385" y="58" text-anchor="middle" font-size="12">Unattainable (13, 4.5)</text>
+</svg>
 <p>This shows us the concept of tradeoffs. Our bakery can't produce both 15 sourdough bread and 5 custom celebration cakes within the 10-hour window; they must choose between these two competing goods. And this is due to the universal condition of scarcity (possessing limited resources and unlimited wants/needs). We could provide a table for the below of all our data exhibiting how much we can produce (that is, the most efficient combinations of our competing goods) given our 10-hour window. If we get more resources, our graph could shift to the right and our PPC would expand, portraying economic growth.</p>
-<table>
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%; margin: 16px 0;">
   <thead>
-    <tr>
-      <th>Production Option</th>
+    <tr style="background-color: #f2f2f2;">
+      <th align="left">Production Option</th>
       <th>Sourdough Bread (Loaves)</th>
       <th>Custom Cakes (Cakes)</th>
-      <th>Opportunity Cost of Moving to Next Option</th>
+      <th align="left">Opportunity Cost of Moving to Next Option</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>A (Max Cakes)</td>
-      <td>0</td>
-      <td>5</td>
+      <td><strong>A (Max Cakes)</strong></td>
+      <td align="center">0</td>
+      <td align="center">5</td>
       <td>&mdash;</td>
     </tr>
     <tr>
-      <td>B</td>
-      <td>9</td>
-      <td>4</td>
+      <td><strong>B</strong></td>
+      <td align="center">9</td>
+      <td align="center">4</td>
       <td>1 cake given up for 9 loaves (0.11 cakes per loaf)</td>
     </tr>
     <tr>
-      <td>C</td>
-      <td>12</td>
-      <td>3</td>
+      <td><strong>C</strong></td>
+      <td align="center">12</td>
+      <td align="center">3</td>
       <td>1 cake given up for 3 additional loaves (0.33 cakes per loaf)</td>
     </tr>
     <tr>
-      <td>D (Max Bread)</td>
-      <td>15</td>
-      <td>0</td>
+      <td><strong>D (Max Bread)</strong></td>
+      <td align="center">15</td>
+      <td align="center">0</td>
       <td>3 cakes given up for 3 additional loaves (1.00 cake per loaf)</td>
     </tr>
   </tbody>
 </table>
 <p>Any point inside the curve would be inefficient bc we're not using our resources to the fullest. Any point on it is efficient and productive. And any point outside it is unattainable due to our scarce resources. Calculating opportunity costs simply means calculating how much we lose per gain (because the next point is our next-best alternative). So if I move from A to B, I have an opportunity cost of 1 cake to 9 loaves, because I've given up 1 cake (from 5 to 4) to get 9 loaves (0 to 9).</p>
 <p>In some PPCs, the line is actually straight, whereas this is curved. This is because the resources required to produce each good differ from one another, and so display an increasing opportunity cost across combinations. Were there not a discrepancy in the kinds of goods (and thus kinds of resources required to produce them), we wouldn't have an increasing opportunity cost but a constant one. For instance, if you're choosing between making plastic spoons and plastic forks, because the molds and machines are roughly the same, your opportunity cost (forks u gain vs. spoons u lose or vice versa) is fairly standard across all combinations. You expect you'll be trading an equal no. of spoons for forks and vice versa. Were the competing goods plastic spoons and jet mobiles, or sourdough bread and custom cakes, it would not be the case.</p>
-          </article>
+                    </article>
           <article id="micro-1-video-5">
             <h3>Video 5</h3>
             <p>Video 5 presented the same conceptual content as Video 4. </p>
